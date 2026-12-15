@@ -105,7 +105,11 @@ class TaskActivityListProviderTest extends TestCase
             ->with(Task::class)
             ->willReturn($entityManager);
 
-        $expected =  ['statusId' => $task->getStatus()->getId(), 'statusName' => $task->getStatus()->getInternalId()];
+        $expected = [
+            'statusId' => $task->getStatus()->getId(),
+            'statusName' => $task->getStatus()->getInternalId(),
+            'statusInternalId' => $task->getStatus()->getInternalId(),
+        ];
         self::assertEquals($expected, $this->provider->getData($this->activityList));
     }
 

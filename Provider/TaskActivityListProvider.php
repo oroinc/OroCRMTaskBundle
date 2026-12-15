@@ -113,12 +113,14 @@ class TaskActivityListProvider implements
             return [
                 'statusId' => null,
                 'statusName' => null,
+                'statusInternalId' => null,
             ];
         }
 
         return [
             'statusId' => $task->getStatus()->getId(),
             'statusName' => $task->getStatus()->getInternalId(),
+            'statusInternalId' => $task->getStatus()->getInternalId(),
         ];
     }
 
