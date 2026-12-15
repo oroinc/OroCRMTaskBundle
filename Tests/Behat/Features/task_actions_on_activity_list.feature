@@ -1,4 +1,5 @@
 @regression
+@playwright-skip
 @ticket-BB-16918
 @fixture-OroTaskBundle:TaskInActivityListFixture.yml
 Feature: Task actions on activity list
